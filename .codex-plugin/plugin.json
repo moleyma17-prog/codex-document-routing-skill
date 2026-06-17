@@ -1,18 +1,18 @@
 {
   "name": "codex-document-routing-skill",
   "version": "0.1.0",
-  "description": "Codex Document Routing Skill plugin",
+  "description": "Native-first document routing for Codex, with MarkItDown as an auxiliary fallback.",
   "author": {
-    "name": "Local developer"
+    "name": "Mrm"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "Codex Document Routing Skill",
-    "shortDescription": "Use Codex Document Routing Skill in Codex.",
-    "longDescription": "Codex Document Routing Skill adds a local Codex plugin scaffold.",
-    "developerName": "Local developer",
+    "shortDescription": "Route document handling safely with native-first logic.",
+    "longDescription": "This plugin helps Codex decide when native document handling is enough and when a fallback such as MarkItDown, OCR, or Azure Content Understanding is warranted.",
+    "developerName": "Mrm",
     "category": "Productivity",
     "capabilities": [],
-    "defaultPrompt": "Help me use Codex Document Routing Skill."
+    "defaultPrompt": "Help me decide how to handle this document safely, using native handling first and fallbacks only when needed."
   }
 }
