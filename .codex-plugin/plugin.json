@@ -1,0 +1,18 @@
+{
+  "name": "codex-document-routing-skill",
+  "version": "0.1.0",
+  "description": "Codex Document Routing Skill plugin",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Document Routing Skill",
+    "shortDescription": "Use Codex Document Routing Skill in Codex.",
+    "longDescription": "Codex Document Routing Skill adds a local Codex plugin scaffold.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Help me use Codex Document Routing Skill."
+  }
+}
